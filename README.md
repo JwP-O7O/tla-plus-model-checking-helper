@@ -204,10 +204,14 @@ Zero external test runners or packages required.
 
 ---
 
-## Links & Ecosystem
+## Related Tools (OrionX Agent Stack)
 
 - **Free Agensi.io Listing:** [TLA+ Model Checking Helper on Agensi.io](https://agensi.io/skills/tla-model-checking-helper-spec-linter-tlc-debugger)
-- **Live Agent Skill Demos & Orchestration Suite:** [orionx.nl/agent-stack](https://orionx.nl/agent-stack/)
+- **Other Free MIT Open-Source Skills (Pure Python 3.10+ stdlib):**
+  - **[Session Handoff Context Pack](https://github.com/JwP-O7O/session-handoff-context-pack)** *(MIT / Free)* — Packs a compact, secret-safe `HANDOFF.md` snapshot of git state, diffs, TODOs, opt-in tests, and open workboard tasks, prints a ready-to-paste resume prompt, and verifies freshness.
+  - **[Swarm Coordinator](https://github.com/JwP-O7O/swarm-coordinator-oss)** *(MIT / Free)* — File-locked `#seq` shared message board for coordinating 2–5 parallel AI coding agents with disjoint file ownership, `#area` channels, read-only verifiers, and deterministic stall checks.
+- **All-in-One Suite ($29 one-time):** **[Autonomous Agent Stack](https://agensi.io/skills/autonomous-agent-stack-full-lifecycle-orchestrator)** — Batteries-included v1.1.0 bundle combining Macro DAG Workboard, Meso Swarm Coordinator, Micro Teamwork Gated Delivery, and `stack_bridge.py`.
+- **Full 6-Skill Showcase & Live-CLI Demos:** [orionx.nl/agent-stack](https://orionx.nl/agent-stack/?utm_source=github&utm_medium=readme&utm_campaign=launch-dec2026&utm_content=tla-plus-model-checking-helper)
 
 ---
 
